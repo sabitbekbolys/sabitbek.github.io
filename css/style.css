@@ -181,13 +181,10 @@ a:focus-visible {
   .lang { grid-area: lang; margin: 0; padding: 0; border: 0; }
   .nav {
     grid-area: nav;
-    justify-content: space-between;
-    gap: 1rem;
-    overflow-x: auto;
-    scrollbar-width: none;
+    flex-wrap: wrap;
+    gap: 0 1.1rem;
   }
-  .nav::-webkit-scrollbar { display: none; }
-  .nav a { font-size: 0.68rem; letter-spacing: 0.1em; }
+  .nav a { font-size: 0.68rem; letter-spacing: 0.1em; padding: 0.3rem 0; }
 }
 @media (max-width: 360px) {
   .nav a { font-size: 0.64rem; letter-spacing: 0.04em; }

@@ -23,16 +23,17 @@ visible.
 | --- | --- |
 | `index.html` | Hero + about, research interests, news, selected publications |
 | `publications.html` | Full list: preprints, journal articles, work in progress |
-| `teaching.html` | Lecturing, TA positions, mentoring |
+| `teaching.html` | Lecturing and TA positions |
+| `mentoring.html` | Research mentoring: students supervised and their projects |
 | `outreach.html` | Media appearances and interviews (YouTube embeds) |
 | `cv.html` | Positions, education, awards |
-| `kk/` | Kazakh version of the same five pages (қазақша нұсқасы) — the EN \| ҚАЗ switch in the top bar jumps between the two versions of a page |
+| `kk/` | Kazakh version of the same six pages (қазақша нұсқасы) — the EN \| ҚАЗ switch in the top bar jumps between the two versions of a page |
 | `css/style.css` | All styling — colours and fonts in the `:root` variables at the top |
 | `js/wave.js` | The wave-equation simulation + 3-D renderer (hero and banner variants) |
 | `assets/photo.jpg` | Profile photo |
 | `assets/favicon.svg` | Browser-tab icon (∂ over a wave) |
 | `robots.txt` | Tells search engines and AI crawlers (ChatGPT, Perplexity, Claude…) they are welcome, and where the sitemap is |
-| `sitemap.xml` | List of all ten pages (English and Kazakh), submitted in Google Search Console and Bing Webmaster Tools — add a line here if you ever add a page |
+| `sitemap.xml` | List of all twelve pages (English and Kazakh), submitted in Google Search Console and Bing Webmaster Tools — add a line here if you ever add a page |
 | `llms.txt` | Plain-text profile with the full publication and media lists, for AI agents |
 | `BingSiteAuth.xml` | Proves site ownership to Bing Webmaster Tools — keep it, and don't rename or move it |
 | `google11c7081b25a57503.html` | Proves site ownership to Google Search Console — keep it, and don't rename or move it |
@@ -53,6 +54,7 @@ with a copy-paste template right there:
 | Add a news item | `index.html` | `ADD NEWS` |
 | Change the featured papers | `index.html` | `UPDATE SELECTED PUBLICATIONS` |
 | Add a course | `teaching.html` | `ADD NEW COURSE` |
+| Add a mentored student | `mentoring.html` | `ADD NEW STUDENT` |
 | Add a video | `outreach.html` | `ADD NEW VIDEO` |
 | Add a press article | `outreach.html` | `ADD NEW ARTICLE` |
 | Add a position / award | `cv.html` | `ADD NEW POSITION` |
@@ -69,8 +71,8 @@ name stays inside `<strong>…</strong>`.
 - **Wave behaviour:** the constants at the top of `js/wave.js` — `K` (wave
   speed), `DAMP` (energy loss), `HEIGHT` (relief), and the rain interval in
   `frame()`.
-- The top bar and footer are repeated in each of the five HTML files — if you
-  change them (e.g. a new email), change them in all five.
+- The top bar and footer are repeated in each of the six HTML files — if you
+  change them (e.g. a new email), change them in all six.
 - **Kazakh version (`kk/`):** the paper lists on `kk/publications.html` and
   the "selected" list on `kk/index.html` are copied from the English pages
   (with status words such as "Submitted" translated), so add papers to the
